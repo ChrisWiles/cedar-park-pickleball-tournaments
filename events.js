@@ -442,18 +442,18 @@ const tournaments = [
     menDetails: "Gender doubles includes 18+ and 50+ age groups with 3.0, 3.5, 4.0, and 4.5+ divisions.",
     womenDetails: "Gender doubles includes 18+ and 50+ age groups with 3.0, 3.5, 4.0, and 4.5+ divisions.",
     mixedDetails: "Mixed doubles includes 18+ and 50+ age groups with 3.0, 3.5, 4.0, and 4.5+ divisions.",
-    format: "Round-robin and bracket play are advertised; check the final event tab for guarantees and Moneyball rules.",
+    format: "Pool round robin and playoffs; at least three games are guaranteed.",
     ratings: "DUPR eligibility is enforced for published 3.0, 3.5, 4.0, and 4.5+ divisions.",
     reporting: "DUPR is enforced for eligibility, but the listing does not explicitly promise that results are uploaded.",
     cost: "$70 registration plus $15 per event.",
     deadline: "Registration closes November 26, 2026.",
-    note: "The header’s end-year display conflicts with the December 4–6, 2026 schedule in the event details. Confirm dates before booking travel."
+    note: "Registration is closed; the page listed five players. The current header and description both show December 4–6, 2026."
   },
   {
     id: "glam-slam-ii", name: "Glam Slam II", venue: "Life Time San Antonio 281", city: "San Antonio", metro: "San Antonio",
     date: "2026-12-05", end: "2026-12-06", dateLabel: "December 5–6, 2026", day: "05–06", month: "DEC",
     distanceMiles: 105, driveMinutes: 105, driveLabel: "about 105 mi · roughly 1 hr 45 min", price: 40, priceLabel: "$40",
-    deadlineDate: "2026-11-29", deadlineLabel: "Register by Nov 29", dupr: true, rating: true,
+    deadlineDate: "2026-12-01", deadlineLabel: "Register by Dec 1", dupr: true, rating: true,
     men: false, women: true, mixed: false, women30: true, mixed30: false, men35: false, women35: true, mixed35: false,
     men40: false, women40: true, mixed40: false, men45: false, women45: true, mixed45: false,
     surface: "Indoor", url: "https://pickleballtournaments.com/tournaments/abe0fbf2-b9f0-4e3f-b5a9-868478114f6e",
@@ -465,13 +465,13 @@ const tournaments = [
     ratings: "The lower band is 3.0 and below, the next runs 3.1–3.999, and the all-age field adds a 4.0+ bracket that fits 4.0 and 4.5 players.",
     reporting: "The organizer explicitly says scores are reported.",
     cost: "$40 per player on the current listing.",
-    deadline: "Registration closes November 29. The listing says no refunds after October 3.",
-    note: "Women only. The refund cutoff passed well before registration closes, so verify the policy before paying."
+    deadline: "Registration closes December 1 at 10 p.m. Central. The listing says no refunds after October 3.",
+    note: "Women only. The page lists 24 players. The refund cutoff passed well before registration closes, so verify the policy before paying."
   },
   {
     id: "casa-winter-space-city", name: "Casa Winter Games · Space City", venue: "Casa de Pickleball · Space City", city: "Houston", metro: "Houston",
     date: "2026-12-04", end: "2026-12-06", dateLabel: "December 4–6, 2026", day: "04–06", month: "DEC",
-    distanceMiles: 175, driveMinutes: 165, driveLabel: "about 175 mi · roughly 2 hr 45 min", price: 45, priceLabel: "$45 + extra event",
+    distanceMiles: 175, driveMinutes: 165, driveLabel: "about 175 mi · roughly 2 hr 45 min", price: 65, priceLabel: "$65 + extra event",
     deadlineDate: "2026-12-01", deadlineLabel: "Register by Dec 1", dupr: true, rating: true,
     men: true, women: true, mixed: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
     men40: true, women40: true, mixed40: true, men45: true, women45: true, mixed45: true,
@@ -483,33 +483,15 @@ const tournaments = [
     format: "At least three matches are guaranteed; final pools and playoffs depend on division size.",
     ratings: "Separate beginner, 3.0, 3.5, 4.0, and 4.5+ brackets are published. Confirm final merges on the live bracket.",
     reporting: "The organizer explicitly says scores are uploaded to DUPR.",
-    cost: "$45 for the first event on the current panel, plus $40 for another event.",
-    deadline: "Registration closes December 1, 2026.",
-    note: "This is one of two Casa tournaments in Houston that weekend. Confirm the Space City location before registering."
-  },
-  {
-    id: "casa-christmas-cup", name: "Casa Pickle Christmas Cup", venue: "Casa de Pickleball · Galleria", city: "Houston", metro: "Houston",
-    date: "2026-12-04", end: "2026-12-06", dateLabel: "December 4–6, 2026", day: "04–06", month: "DEC",
-    distanceMiles: 170, driveMinutes: 165, driveLabel: "about 170 mi · roughly 2 hr 45 min", price: 15, priceLabel: "$15 + event fees",
-    deadlineDate: "2026-12-02", deadlineLabel: "Register by Dec 2", dupr: true, rating: true,
-    men: true, women: true, mixed: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
-    men40: true, women40: true, mixed40: true, men45: true, women45: true, mixed45: true,
-    surface: "Indoor", url: "https://pickleballtournaments.com/tournaments/casa-pickle-christmas-cup-1",
-    summary: "A second Casa holiday option with beginner through 4.5 divisions at the Galleria location.",
-    menDetails: "Men’s doubles is offered Saturday from beginner through 4.5.",
-    womenDetails: "Women’s doubles is offered Saturday from beginner through 4.5.",
-    mixedDetails: "Mixed doubles is offered Sunday from beginner through 4.5.",
-    format: "At least three matches are guaranteed; final pools and playoffs depend on division size.",
-    ratings: "Separate beginner, 3.0, 3.5, 4.0, and 4.5 brackets are published. Confirm any post-registration merges.",
-    reporting: "The organizer explicitly says scores are uploaded to DUPR.",
-    cost: "$15 base registration plus event fees shown at checkout.",
-    deadline: "Registration closes December 2, 2026.",
-    note: "The full event fee is not stated in the summary panel. Compare the Galleria and Space City checkout totals before choosing."
+    cost: "$65 regular entry, plus $40 for another event; bracket prices may vary.",
+    deadline: "Registration closes December 1. Voluntary withdrawal refunds ended November 10; exceptions apply for unfilled brackets and unsuccessful waitlists.",
+    note: "Six players were listed November 30. A former Christmas Cup listing now describes this same Space City tournament and directs registration to Fluid; it is not counted twice.",
+    email: "tournament@casapickle.com"
   },
   {
     id: "elite-jingle-ball", name: "Elite The Woodlands Jingle Ball Classic", venue: "Elite Pickleball Club", city: "The Woodlands · Houston", metro: "Houston",
     date: "2026-12-04", end: "2026-12-06", dateLabel: "December 4–6, 2026", day: "04–06", month: "DEC",
-    distanceMiles: 175, driveMinutes: 165, driveLabel: "about 175 mi · roughly 2 hr 45 min", price: 25, priceLabel: "$25 + event fees",
+    distanceMiles: 175, driveMinutes: 165, driveLabel: "about 175 mi · roughly 2 hr 45 min", price: 45, priceLabel: "$45 + event fees",
     deadlineDate: "2026-12-03", deadlineLabel: "Register by Dec 3", dupr: true, rating: true,
     men: true, women: true, mixed: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
     men40: true, women40: true, mixed40: true, men45: true, women45: true, mixed45: true,
@@ -521,9 +503,9 @@ const tournaments = [
     format: "At least three games are guaranteed. Singles, mixed, and gender doubles run across the weekend.",
     ratings: "Separate 2.5, 3.0, 3.5, 4.0, and 4.5 divisions are published. The director may merge small brackets.",
     reporting: "The organizer explicitly says scores are uploaded to DUPR.",
-    cost: "$25 base registration on the current panel, rising later, plus event fees.",
+    cost: "$45 base registration, plus event fees.",
     deadline: "Registration closes December 3, 2026.",
-    note: "The base fee can rise before the deadline and does not include every event charge. Verify checkout before paying."
+    note: "The page listed 105 players. Its venue section says 3095 FM 1488, while the description says 3905; confirm the address and checkout total."
   },
   {
     id: "era-texas-open", name: "ERA Pickleball Texas Open", venue: "ERA Pickleball", city: "The Woodlands · Houston", metro: "Houston",
@@ -542,7 +524,7 @@ const tournaments = [
     reporting: "All scores are explicitly submitted to DUPR.",
     cost: "$35 registration now, plus event fees shown at checkout. The base price changes to $45 on December 7.",
     deadline: "Registration closes December 6. Refunds end November 6, less a $5 service fee and $15 processing fee.",
-    note: "The page lists 293 players. This sits outside the two-hour view and appears under All listed Texas events."
+    note: "The page lists 466 players. This sits outside the two-hour view and appears under All listed Texas events."
   },
   {
     id: "san-antonio-open", name: "San Antonio Open", venue: "Texas Pickle Hall", city: "Live Oak · San Antonio", metro: "San Antonio",
@@ -561,7 +543,7 @@ const tournaments = [
     reporting: "The listing does not explicitly say whether match results are uploaded to DUPR.",
     cost: "$65 per player on the current listing.",
     deadline: "Registration closes December 9, 2026.",
-    note: "This is a strong match-volume option, but DUPR reporting remains unconfirmed. Check the live event tab before paying."
+    note: "The page lists 38 players. DUPR reporting remains unconfirmed; check the live event tab before paying."
   },
   {
     id: "texas-gold-cup", name: "Texas Gold Cup", venue: "The Picklr Hurst", city: "Hurst · Dallas–Fort Worth", metro: "Dallas–Fort Worth",
@@ -580,12 +562,12 @@ const tournaments = [
     reporting: "The listing does not explicitly say whether match results are uploaded to DUPR.",
     cost: "$65 per player on the current listing.",
     deadline: "Registration closes December 16, 2026.",
-    note: "Confirm winter travel and division availability before paying."
+    note: "The organizer still lists December 19–20 at Picklr Hurst. The registration page could not be independently reopened on November 30; reconfirm fees, deadlines, and availability before travel."
   },
   {
     id: "ppp-san-antonio-2027", name: "PPP Amateur/Senior Tour · San Antonio", venue: "The Picklr San Antonio", city: "Live Oak · San Antonio", metro: "San Antonio",
     date: "2027-02-05", end: "2027-02-07", dateLabel: "February 5–7, 2027", day: "05–07", month: "FEB",
-    distanceMiles: 105, driveMinutes: 105, driveLabel: "about 105 mi · 1 hr 45 min", price: 45, priceLabel: "$45 + event fees",
+    distanceMiles: 105, driveMinutes: 105, driveLabel: "about 105 mi · 1 hr 45 min", price: 55, priceLabel: "$55 + event fees",
     deadlineDate: "2027-02-17", deadlineLabel: "Published cutoff Feb 17", dupr: true, rating: true,
     men: true, women: true, mixed: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
     men40: false, women40: false, mixed40: false, men45: false, women45: false, mixed45: false,
@@ -597,7 +579,7 @@ const tournaments = [
     format: "Full round-robin pool play into bracket play. Matches are best two of three games to 11; the guarantee ranges from 8 to 14 games for divisions with four to eight teams.",
     ratings: "DUPR gates placement. The organizer defines 3.0 as 3.00–3.49 and 3.5 as 3.50–3.99, permits playing up by half a point, and prohibits playing down.",
     reporting: "The organizer explicitly says divisions are DUPR-recorded and reported.",
-    cost: "$45 base registration, separate per-event fees, and a $5 processing fee. The page says prices rise in phases but does not publish the current event-fee schedule in its summary.",
+    cost: "$55 base registration on the current panel, plus event and processing fees; confirm the total at checkout.",
     deadline: "The page lists registration ending February 17, ten days after the February 5–7 event. A valid registration cutoff is therefore unknown.",
     note: "Advance listing only. It currently shows zero players. Its description links to an unrelated Hurst page, the refund policy names May 14, 2026, and the registration cutoff falls after the event. Confirm dates, brackets, fees, availability, and refund terms directly before making plans."
   }

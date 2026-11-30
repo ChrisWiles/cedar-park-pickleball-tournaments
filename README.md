@@ -43,7 +43,7 @@ The finder separates play type, skill, travel, date range, DUPR reporting, searc
 
 ## November 30 refresh
 
-Added 002 Farewell at Picklr Austin West, February 26–28. Its price and refund policy conflict across the listing. Austin Amateur Open now lists $75; Liveball availability was refreshed. The November 16 work below was previously unpublished.
+Added 002 Farewell at Picklr Austin West, February 26–28. Its price and refund policy conflict across the listing. Austin Amateur Open now lists $75; Liveball availability was refreshed. Reviewed the remaining statewide listings: the former Casa Christmas Cup now points to the same Space City event and was removed as a duplicate; refreshed the Glam Slam deadline, current Casa, Elite and PPP fees, and available player counts. Elite's address and PPP's registration and refund dates conflict; the Hurst organizer confirms the event dates but its registration page could not be reopened. The November 16 work below was previously unpublished.
 
 ## November 16 refresh
 

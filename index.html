@@ -7,9 +7,9 @@
   <meta name="description" content="Quickly compare women’s, mixed, and men’s pickleball tournaments near Austin and across Texas by skill, drive time, price, games, deadline, and DUPR reporting.">
   <meta name="theme-color" content="#183f35">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=20261026-scan3">
-  <script src="events.js?v=20261026-scan3" defer></script>
-  <script src="app.js?v=20261026-scan3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261116">
+  <script src="events.js?v=20261116" defer></script>
+  <script src="app.js?v=20261116" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#explorer">Skip to tournament finder</a>
@@ -27,12 +27,12 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="dot" aria-hidden="true"></span> YOUR FALL &amp; WINTER GAME PLAN</p>
         <h1 id="page-title">Find your next <em>good match.</em></h1>
-        <p class="intro">Compare verified Texas tournaments by bracket, drive, price, games, deadline, and DUPR reporting—without opening every registration page.</p>
+        <p class="intro">Compare Texas tournaments by bracket, drive, price, games, deadline, and DUPR reporting. Check the linked organizer page for current details.</p>
         <div class="hero-actions">
           <a class="primary" href="#explorer">Find tournaments <span aria-hidden="true">↓</span></a>
-          <p><strong>25</strong> tournaments · <strong>4</strong> metro areas</p>
+          <p><strong id="tournament-total">—</strong> upcoming tournaments · <strong>4</strong> metro areas</p>
         </div>
-        <p class="edition">October 26, 2026 edition · Verified through February 26, 2027</p>
+        <p class="edition">November 30, 2026 edition · Outlook through March 30, 2027, plus an April team event</p>
       </div>
       <div class="court-art" aria-hidden="true">
         <div class="court-label">MORE COURT TIME. LESS HOMEWORK.</div>
@@ -46,8 +46,8 @@
         <h2 id="explorer-title" class="sr-only">Choose a tournament guide view</h2>
 
         <div class="experience-tabs" role="tablist" aria-label="Tournament guide views">
-          <button id="tab-tournaments" role="tab" type="button" aria-selected="true" aria-controls="panel-tournaments" tabindex="0" data-view-target="tournaments">Tournaments <span>25</span></button>
-          <button id="tab-team" role="tab" type="button" aria-selected="false" aria-controls="panel-team" tabindex="-1" data-view-target="team">Team events <span>4</span></button>
+          <button id="tab-tournaments" role="tab" type="button" aria-selected="true" aria-controls="panel-tournaments" tabindex="0" data-view-target="tournaments">Tournaments <span>—</span></button>
+          <button id="tab-team" role="tab" type="button" aria-selected="false" aria-controls="panel-team" tabindex="-1" data-view-target="team">Team events <span>—</span></button>
           <button id="tab-recurring" role="tab" type="button" aria-selected="false" aria-controls="panel-recurring" tabindex="-1" data-view-target="recurring">Recurring play</button>
         </div>
 
@@ -93,7 +93,7 @@
           <label class="select-field team-filter"><span>Show</span><select id="team-filter"><option value="all">All team options</option><option value="local">Local dated event</option><option value="travel">Within about 2 hours</option><option value="recurring">Recurring play</option></select></label>
           <p id="team-count" class="result-count" aria-live="polite"></p>
           <div id="team-list" class="team-list"></div>
-          <p class="provenance">Team listings checked October 26, 2026. The Texas Ranchers MiLP at Apex is local. Both Pickle Y'all events in Wimberley fall within the two-hour view.</p>
+          <p class="provenance">Team sources checked November 16, 2026. Shamrock Smash is local; Turkey Trio in Wimberley is a longer drive. Recurring play is identified separately. No future local official MiLP date was verified in this review.</p>
         </div>
 
         <div id="panel-recurring" class="view-panel" role="tabpanel" aria-labelledby="tab-recurring" hidden>
@@ -105,7 +105,7 @@
             <div><span>THU</span><strong>50+ mixed doubles</strong><span>Both partners 50 or older</span></div>
           </div>
           <div class="recurring-actions"><a class="primary" href="https://play.pickleland.com/programs" target="_blank" rel="noopener noreferrer">Browse individual bookings <span aria-hidden="true">↗</span></a><a class="text-link" href="https://pickleland.com/tournaments" target="_blank" rel="noopener noreferrer">Read tournament details ↗</a></div>
-          <p class="provenance">Recurring offerings are separate from verified dated events through February 26.</p>
+          <p class="provenance">Recurring offerings are separate from individually verified dated events.</p>
         </div>
       </div>
     </section>
@@ -117,7 +117,7 @@
         <div><h3>Distance and drive time</h3><p>Mileage and drive times are rough planning estimates from central Cedar Park, not live navigation. Check live directions before leaving.</p></div>
         <div><h3>How bracket matching works</h3><p>Some organizers use exact skill brackets. Others publish combined-team caps or broader bands. “Compatible combined bracket” means the published structure can fit that level, not that an exact bracket is guaranteed.</p></div>
       </div>
-      <p class="provenance">Organizer sources reviewed October 26, 2026. Every listing links to its direct organizer or registration page. Availability, fees, brackets, and reporting can still change after this snapshot.</p>
+      <p class="provenance">Selected local sources reviewed November 30, 2026; other listings retain earlier research. Availability, fees, brackets, and reporting can change; confirm on the linked organizer page.</p>
     </section>
   </main>
 

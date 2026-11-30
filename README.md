@@ -1,6 +1,6 @@
 # Next Court — Austin and Texas tournament guide
 
-A responsive, static guide to 25 upcoming fall and winter 2026 doubles tournaments, three dated team events, and Pickleland’s recurring programs. The default view stays within 40 miles of Cedar Park; a second range reaches roughly two hours, and the statewide view covers Austin, San Antonio, Houston, and Dallas–Fort Worth.
+A responsive, static guide to upcoming doubles tournaments, dated team events, and Pickleland’s recurring programs. The November 30 outlook covers four months through March 30, 2027, with an additional April team event. The default view stays within 40 miles of Cedar Park; a second range reaches roughly two hours, and the statewide view covers Austin, San Antonio, Houston, and Dallas–Fort Worth.
 
 **Live:** https://chriswiles.github.io/cedar-park-pickleball-tournaments/
 
@@ -19,8 +19,8 @@ Open http://localhost:4173. GitHub Pages serves the repository root on `main`; `
 - Edit the structured records in `events.js` and the edition date in `index.html`.
 - Keep organizer URLs direct where available. Links to general directories or club sites are explicitly labeled.
 - Preserve distinctions between confirmed DUPR reporting (`dupr: true`), explicitly non-recorded events (`dupr: false`), and unknown reporting (`dupr: null`). Rating eligibility alone does not establish reporting.
-- Fees and bracket availability are an October 26, 2026 snapshot. The guide does not automatically discover new events or refresh source data. Passed deadlines and main event dates are labeled using the current date in America/Chicago.
-- Completed listings are removed from the upcoming data after their advertised dates pass. This is not a claim that an event occurred or was canceled.
+- Selected local sources were checked November 30, 2026; other listings retain earlier research. Fees and availability can change. The guide does not automatically discover new events or refresh source data.
+- Completed listings are hidden from upcoming views after their advertised dates pass, using America/Chicago dates. This is not a claim that an event occurred or was canceled.
 - Distances and drive times are planning estimates from central Cedar Park, not live navigation. The 40-mile filter uses approximate distance; the two-hour filter uses a normal-traffic estimate.
 - Sort by listed fee uses each event’s current base or first-division price. Additional event and service fees can apply, so checkout prices may differ.
 
@@ -35,11 +35,32 @@ Google Fonts is optional; system sans-serif fonts render if unavailable. No anal
 
 ## Team and recurring play
 
-The `Team events` and `Recurring play` tabs keep team formats and weekly programs separate from dated doubles tournaments. The team view includes the local Texas Ranchers MiLP at Apex, two amateur team events in Wimberley, and Pickleland’s recurring program. Local, travel, and recurring filters are independent of the doubles filters. Eligibility enforcement and result reporting are documented separately for every team listing.
+The `Team events` and `Recurring play` tabs keep team formats and weekly programs separate from dated doubles tournaments. The team view includes Shamrock Smash, the Turkey Trio in Wimberley, and Pickleland’s recurring program. Local, travel, and recurring filters are independent of the doubles filters. Eligibility enforcement and result reporting are documented separately for every team listing.
 
 ## Doubles divisions
 
 The finder separates play type, skill, travel, date range, DUPR reporting, search, and sort controls. Compact comparison rows show the fields people need to scan first, including bracket fit, drive, listed price, guaranteed games, reporting status, and registration deadline. Expanding a row reveals the complete schedules, eligibility, warnings, fees, source uncertainty, and registration link. A match can be an exact skill bracket or a clearly published combined-team or “and above” band that fits that player level; the row calls out the difference. Filter choices are preserved in the URL for sharing.
+
+## November 30 refresh
+
+Added 002 Farewell at Picklr Austin West, February 26–28. Its price and refund policy conflict across the listing. Austin Amateur Open now lists $75; Liveball availability was refreshed. The November 16 work below was previously unpublished.
+
+## November 16 refresh
+
+Added the December 5 King of the Haus men’s event in Pflugerville, the January 23–24 Austin Amateur Open, and April 3 Shamrock Smash at Picklr Austin West. Shamrock is an amateur team event and says it is not DUPR-rated; its refund statements conflict. Turkey Trio now identifies its 50+ title and current limited availability. Apex and Liveball fees and availability were refreshed. Completed events are hidden automatically, including the November 14–15 local MiLP. The guide does not claim a new local official MiLP date was found. Some statewide listings retain older source checks and should be confirmed before registration.
+
+## November 2 refresh
+
+Coverage now extends through March 2, 2027. The guide has 29 upcoming doubles listings and three team options. Hallowteam was removed from the upcoming team view after its October 30–31 dates passed; this does not establish whether every advertised bracket occurred.
+
+- Apex Turkey Tourney: added the November 21–22 split-age weekend in Cedar Park. Every team must pair one player age 50+ with one under 50. Combined 7.0, 8.0, and 9.0 divisions are DUPR-recorded; Open cash divisions are not.
+- Everything Pickleball Come & Eat It: added the November 22 Georgetown listing. Its women’s and men’s 50+ brackets accept players through 3.99, while the coed bracket stops at 3.10. The title says 2027 but the event card says 2026, so the conflict remains visible.
+- Liveball Austin Winter Classic: added the December 11–13 event at Apex now that the organizer has published the venue, brackets, fees, reporting policy, and cancellation schedule. The overview says Friday is 40+, while live bracket names say 45+.
+- February outlook: added the February 5–7 Pickleball Power Play listing in Live Oak as an advance longer-drive option. The page still contains an unrelated Hurst link, a May 2026 refund date, and a registration cutoff after the event, so the listing is clearly marked for direct confirmation.
+- Current availability: Fall Flannel’s direct page and directory disagree on the total field, but the visible women’s under-6 bracket has five spots left. Turkey Bowl now shows 27–29 players across its direct and directory views, with three to six spots in the visible mixed target brackets. The Texas Ranchers MiLP lists 44 players.
+- Recurring play: Pickleland still separates weekly non-recorded brackets from larger events that publish their own reporting policy. No verified local January tournament or future local official MiLP date was found in the current organizer calendars.
+
+Primary organizer and registration pages were checked on November 2. Rating eligibility and result reporting remain separate throughout the guide, and source conflicts are shown instead of silently resolved.
 
 ## October 26 refresh
 

@@ -39,8 +39,8 @@ const escapeHtml = value => String(value).replace(/[&<>"']/g, character => ({
 }[character]));
 
 function addDays(dateString, days) {
-  const date = new Date(`${dateString}T12:00:00`);
-  date.setDate(date.getDate() + days);
+  const date = new Date(`${dateString}T12:00:00Z`);
+  date.setUTCDate(date.getUTCDate() + days);
   return new Intl.DateTimeFormat('en-CA', {
     timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit'
   }).format(date);
@@ -123,8 +123,8 @@ function fitInfo(event) {
 
 function guaranteeLabel(event) {
   const text = `${event.format || ''} ${event.summary || ''}`.toLowerCase();
-  const words = {three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8};
-  const match = text.match(/(?:at least|min(?:imum)?(?: of)?|guarantees?)?\s*(three|four|five|six|seven|eight|\d+)\s+(?:played\s+)?(?:games|matches)/);
+  const words = {three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9};
+  const match = text.match(/(?:at least|min(?:imum)?(?: of)?|guarantees?)?\s*(three|four|five|six|seven|eight|nine|\d+)\s+(?:played\s+)?(?:games|matches)/);
   if (!match) return 'Check format';
   const value = words[match[1]] || Number(match[1]);
   const approximate = /at least|min(?:imum)?|guarantee/.test(match[0]);
@@ -152,6 +152,9 @@ function dateMarkup(event) {
 
 function renderEvent(event) {
   const e = Object.fromEntries(Object.entries(event).map(([key, value]) => [key, typeof value === 'string' ? escapeHtml(value) : value]));
+  const latest = ['002-farewell', 'austin-amateur-open-2027', 'liveball-winter-classic', 'king-of-the-haus'].includes(event.id);
+  const recent = ['apex-turkey-tourney', 'turkey-bowl', 'ppp-san-antonio-2027'].includes(event.id);
+  const sourceAge = latest ? 'Selected details checked November 30, 2026.' : recent ? 'Selected details checked November 16, 2026.' : 'Details last researched October 26 or November 2, 2026; reconfirm with the organizer.';
   const fit = fitInfo(event);
   const dupr = duprInfo(event);
   const deadline = deadlineInfo(event);
@@ -170,7 +173,7 @@ function renderEvent(event) {
       <span class="row-action"><span class="detail-show">Details</span><span class="detail-hide">Close</span></span>
     </summary>
     <div class="event-details">
-      <div class="event-overview"><p class="event-summary-copy">${e.summary}</p><div class="watch"><strong>Before you register</strong><p>${e.note}</p></div></div>
+      <div class="event-overview"><p class="event-summary-copy">${e.summary}</p><div class="watch"><strong>Before you register</strong><p>${e.note}</p><p>${sourceAge}</p></div></div>
       <dl class="detail-list"><div><dt>Men’s doubles</dt><dd>${e.menDetails}</dd></div><div><dt>Women’s doubles</dt><dd>${e.womenDetails}</dd></div><div><dt>Mixed doubles</dt><dd>${e.mixedDetails}</dd></div><div><dt>Format</dt><dd>${e.format}</dd></div></dl>
       <dl class="detail-list"><div><dt>Entry fees</dt><dd>${e.cost}</dd></div><div><dt>Registration</dt><dd>${e.deadline}</dd></div><div><dt>Rating fit</dt><dd>${e.ratings}</dd></div><div><dt>DUPR reporting</dt><dd>${e.reporting}</dd></div>${event.email ? `<div><dt>Organizer contact</dt><dd><a href="mailto:${e.email}">${e.email}</a></dd></div>` : ''}</dl>
       <a class="primary event-cta" href="${e.url}" target="_blank" rel="noopener noreferrer">Open event and registration <span aria-hidden="true">↗</span><span class="sr-only"> for ${e.name}</span></a>
@@ -202,11 +205,14 @@ function activeFilterSummary(events) {
   if (state.date !== 'all') pieces.push(dateControl.options[dateControl.selectedIndex].text);
   if (state.dupr) pieces.push('DUPR confirmed');
   if (state.query) pieces.push(`“${state.query}”`);
-  return `Showing ${events.length} of ${tournaments.length} tournaments · ${pieces.join(' · ')}`;
+  return `Showing ${events.length} of ${tournaments.filter(event => event.end >= today).length} upcoming tournaments · ${pieces.join(' · ')}`;
 }
 
 function renderEvents() {
   const events = matchingEvents();
+  const upcomingCount = tournaments.filter(event => event.end >= today).length;
+  document.querySelector('#tournament-total').textContent = upcomingCount;
+  document.querySelector('#tab-tournaments span').textContent = upcomingCount;
   eventList.innerHTML = events.map(renderEvent).join('');
   resultCount.textContent = activeFilterSummary(events);
   emptyState.hidden = events.length > 0;
@@ -215,13 +221,15 @@ function renderEvents() {
 }
 
 function renderTeamEvents() {
-  const visible = teamEvents.filter(event => state.teamFilter === 'all' || event.group === state.teamFilter);
-  const counts = group => teamEvents.filter(event => event.group === group).length;
-  document.querySelector('#team-count').textContent = `Showing ${visible.length} of ${teamEvents.length} team options · ${counts('local')} local · ${counts('travel')} within about two hours · ${counts('recurring')} recurring`;
+  const upcoming = teamEvents.filter(event => !event.end || event.end >= today);
+  const visible = upcoming.filter(event => state.teamFilter === 'all' || event.group === state.teamFilter);
+  const counts = group => upcoming.filter(event => event.group === group).length;
+  document.querySelector('#tab-team span').textContent = upcoming.length;
+  document.querySelector('#team-count').textContent = `Showing ${visible.length} of ${upcoming.length} team options · ${counts('local')} local · ${counts('travel')} within about two hours · ${counts('recurring')} recurring`;
   document.querySelector('#team-list').innerHTML = visible.map(event => {
     const e = Object.fromEntries(Object.entries(event).map(([key, value]) => [key, escapeHtml(value)]));
     const passed = event.end && today > event.end;
-    return `<details class="team-row" id="${e.id}"><summary><span class="team-status">${e.status}</span><span class="team-identity"><strong>${e.name}</strong><span>${e.date} · ${e.venue}</span></span><span class="row-action"><span class="detail-show">Details</span><span class="detail-hide">Close</span></span></summary><div class="team-details">${passed ? '<p class="past-notice">This event has passed.</p>' : ''}<div class="watch"><strong>Before you build your team</strong><p>${e.note}</p></div><dl class="detail-list"><div><dt>Team and format</dt><dd>${e.format}</dd></div><div><dt>Rating requirements</dt><dd>${e.ratings}</dd></div><div><dt>Fees and registration</dt><dd>${e.cost}</dd></div><div><dt>DUPR reporting</dt><dd>${e.reporting}</dd></div></dl><div class="team-actions"><a class="primary" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.linkLabel} <span aria-hidden="true">↗</span></a>${event.booking ? `<a class="text-link" href="${e.booking}" target="_blank" rel="noopener noreferrer">Browse individual bookings ↗</a>` : ''}</div></div></details>`;
+    return `<details class="team-row" id="${e.id}"><summary><span class="team-status">${e.status}</span><span class="team-identity"><strong>${e.name}</strong><span>${e.date} · ${e.venue}</span></span><span class="row-action"><span class="detail-show">Details</span><span class="detail-hide">Close</span></span></summary><div class="team-details">${passed ? '<p class="past-notice">This event has passed.</p>' : ''}<div class="watch"><strong>Before you build your team</strong><p>${e.note}</p></div><dl class="detail-list"><div><dt>Team and format</dt><dd>${e.format}</dd></div><div><dt>Rating requirements</dt><dd>${e.ratings}</dd></div><div><dt>Fees and registration</dt><dd>${e.cost}</dd></div><div><dt>DUPR reporting</dt><dd>${e.reporting}</dd></div>${event.email ? `<div><dt>Organizer contact</dt><dd><a href="mailto:${e.email}">${e.email}</a></dd></div>` : ''}</dl><div class="team-actions"><a class="primary" href="${e.url}" target="_blank" rel="noopener noreferrer">${e.linkLabel} <span aria-hidden="true">↗</span></a>${event.booking ? `<a class="text-link" href="${e.booking}" target="_blank" rel="noopener noreferrer">Browse individual bookings ↗</a>` : ''}</div></div></details>`;
   }).join('');
 }
 

@@ -1,5 +1,49 @@
-// Curated snapshot: October 26, 2026. See README for maintenance notes.
+// Mixed-date curated snapshot: local additions checked November 16, 2026. See README.
 const tournaments = [
+  {
+    id: "002-farewell", name: "002 Farewell Tournament", venue: "The Picklr Austin West", city: "Austin", metro: "Austin area",
+    date: "2027-02-26", end: "2027-02-28", dateLabel: "February 26–28, 2027", day: "26–28", month: "FEB",
+    distanceMiles: 12, driveMinutes: 20, driveLabel: "approx. 12 mi · 15–25 min", price: 65, priceLabel: "$65 currently + extra event",
+    deadlineDate: "2027-02-23", deadlineLabel: "Register by Feb 23", dupr: true, rating: true,
+    men: true, women: true, mixed: true, men30: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true, men40: true, women40: true, mixed40: true, men45: true, women45: true, mixed45: true,
+    surface: "Indoor", url: "https://app.fluidpb.com/tournaments/002-farewell",
+    summary: "Local 3.0–4.5 and open doubles with age divisions, recorded to DUPR.",
+    menDetails: "Friday: 50+ and 60+. Saturday: 35+ and open age. The schedule advertises 3.5; confirm the exact bracket and start time.",
+    womenDetails: "Friday: 50+ and 60+. Saturday: 35+ and open age. Friday’s visible 3.5 brackets allow individual DUPR 3.00–4.04.",
+    mixedDetails: "Sunday: any age, 35+, and 50+; the schedule advertises 3.5. Confirm the specific bracket caps.",
+    format: "Round robin followed by single elimination for most divisions; men’s Open uses double elimination unless eight or fewer teams enter. The page does not state a game guarantee.",
+    ratings: "DUPR enforced. Caps vary; the visible women’s 50+ and 60+ 3.5 brackets allow 3.00–4.04 per player. Confirm other individual and combined caps.", reporting: "The organizer says all divisions are DUPR recorded.",
+    cost: "$65 currently, plus $35 for another bracket. The listed future price tiers conflict with the description; confirm checkout.",
+    deadline: "Registration panel closes February 23. It offers free cancellation through January 26, but the written policy names April 1, 2026 and a $10 fee. Confirm refund terms.",
+    note: "The page showed 18 players on November 30. Its fee and refund schedules conflict; verify availability and policy with the organizer.", email: "Team002@002pickleball.com"
+  },
+  {
+    id: "king-of-the-haus", name: "King of the Haus · Men’s 3.5+", venue: "Austin Pickle Haus", city: "Pflugerville", metro: "Austin area",
+    date: "2026-12-05", end: "2026-12-05", dateLabel: "December 5, 2026", day: "05", month: "DEC",
+    distanceMiles: 25, driveMinutes: 35, driveLabel: "approx. 25 mi · 30–40 min", price: 75, priceLabel: "$75 through Dec 1",
+    deadlineDate: "2026-12-03", deadlineLabel: "Register by Dec 3", dupr: true, rating: true,
+    men: true, women: false, mixed: false, men35: true, men40: false, men45: false,
+    surface: "Indoor", url: "https://pickleballtournaments.com/tournaments/king-of-the-haus-mens-doubles-3-5-at-austin-pickle-haus",
+    summary: "Men’s 3.5–3.99 doubles in Pflugerville, with nine games guaranteed.",
+    menDetails: "December 5 at 5 p.m.: 3.5–3.99; lower-rated players may play up.", womenDetails: "No women’s division listed.", mixedDetails: "No mixed division listed.",
+    format: "Nine games guaranteed. Three pools of four teams, round robin followed by playoffs; each match is three games to 11.",
+    ratings: "Individual DUPR 3.5–3.99; players below 3.5 may play up. No combined cap is stated.", reporting: "The organizer says all games are DUPR recorded.",
+    cost: "$75 per player, rising to $85 December 2.", deadline: "Registration closes December 3 at 11:45 p.m. Central. Through November 30, withdrawals incur a $15 administrative fee plus platform fees; no refund afterward.",
+    note: "The organizer advertises 12 teams and a $300 prize for a full field. The page showed 12 registered players on November 30; check division availability."
+  },
+  {
+    id: "austin-amateur-open-2027", name: "Austin Amateur Open", venue: "Austin Pickle Ranch", city: "Austin", metro: "Austin area",
+    date: "2027-01-23", end: "2027-01-24", dateLabel: "January 23–24, 2027", day: "23–24", month: "JAN",
+    distanceMiles: 20, driveMinutes: 30, driveLabel: "approx. 20 mi · 25–35 min", price: 75, priceLabel: "$75 + extra event",
+    deadlineDate: "2027-01-20", deadlineLabel: "Register by Jan 20", dupr: null, rating: true,
+    men: true, women: true, mixed: true, men30: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true, men40: true, women40: true, mixed40: true, men45: true, women45: true, mixed45: true,
+    surface: "Indoor", url: "https://pickleballtournaments.com/tournaments/austin-amateur-open-at-austin-pickle-ranch",
+    summary: "An APA weekend with 3.5 doubles and age-based options in North Austin.",
+    menDetails: "Saturday, January 23: 3.5, including any-age and 50+ brackets.", womenDetails: "Saturday, January 23: skill and age divisions including 3.5; confirm bracket availability.", mixedDetails: "Sunday, January 24: skill and age divisions including 3.5; confirm bracket availability.",
+    format: "Round robin followed by brackets for advancing teams; at least six games guaranteed.", ratings: "APA uses skill and age brackets and applies its published DUPR qualifying rules. Confirm individual and combined limits with the organizer.", reporting: "The event page uses DUPR for placement but does not explicitly confirm result reporting.",
+    cost: "$75 per player currently; the page says it rises to $85 December 24. First event included; each additional event is $35.", deadline: "Registration closes January 20 at 8 a.m. The organizer offers no refunds; withdrawals at least two weeks before the event receive a credit.",
+    note: "The listing showed seven players on November 30. Brackets may be merged or split; verify age eligibility, start times, and reporting before registering."
+  },
   {
     id: "trey-baring", name: "Trey Baring Foundation Tournament", venue: "Tejas Pickleball Club", city: "Georgetown", metro: "Austin area",
     date: "2026-11-07", end: "2026-11-07", dateLabel: "November 7, 2026", day: "07", month: "NOV",
@@ -19,6 +63,66 @@ const tournaments = [
     deadline: "Registration closes November 2, 2026. The organizer advertises an 8 a.m. event start.",
     note: "Registration is open. The October 7 refund cutoff has passed, so later withdrawals are treated as donations. Source prices differ.",
     email: "treybaringfoundation@gmail.com"
+  },
+  {
+    id: "apex-turkey-tourney", name: "Apex Turkey Tourney", venue: "Apex Pickleball Club", city: "Cedar Park", metro: "Austin area",
+    date: "2026-11-21", end: "2026-11-22", dateLabel: "November 21–22, 2026", day: "21–22", month: "NOV",
+    distanceMiles: 4, driveMinutes: 12, driveLabel: "about 4 mi · 10–15 min", price: 50, priceLabel: "$50 regular",
+    deadlineDate: "2026-11-20", deadlineLabel: "Register by Nov 20", dupr: true, rating: true,
+    men: true, women: true, mixed: true, men30: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
+    men40: true, women40: true, mixed40: true, men45: true, women45: true, mixed45: true,
+    surface: "Indoor", url: "https://app.fluidpb.com/tournaments/apex-turkey-tourney",
+    summary: "The closest weekend option, using combined-DUPR bands and a required split-age partnership.",
+    menDetails: "Saturday, November 21: combined-team caps of 7.0, 8.0, and 9.0, plus a non-recorded Open cash division.",
+    womenDetails: "Saturday, November 21: combined-team caps of 7.0, 8.0, and 9.0.",
+    mixedDetails: "Sunday, November 22 at noon: combined-team caps of 7.0, 8.0, and 9.0, plus a non-recorded Open cash division.",
+    format: "Tournament-style play with championship brackets and guaranteed matches; the page does not publish the exact game minimum.",
+    ratings: "Every team must pair one player age 50+ with one player under 50. Rated divisions cap the two-player total at 7.0, 8.0, or 9.0; the page does not publish a separate individual cap.",
+    reporting: "All combined-DUPR divisions are explicitly recorded. Open cash divisions are explicitly not recorded.",
+    cost: "$50 per player in combined divisions; the visible men’s Open bracket lists $65. Lunch is included.",
+    deadline: "Registration closes November 20. Free cancellation runs through November 19; no refund is advertised afterward.",
+    note: "The split-age rule appears in the description but not the visible bracket limits. On November 16 the men’s combined-8 bracket was full, and men’s and women’s combined-7 each showed four spots. Confirm partner ages and availability.",
+    email: "info@apexpbclubs.com"
+  },
+  {
+    id: "everything-pickleball-tejas", name: "Everything Pickleball Come & Eat It", venue: "Tejas Pickleball Club", city: "Georgetown", metro: "Austin area",
+    date: "2026-11-22", end: "2026-11-22", dateLabel: "November 22, 2026", day: "22", month: "NOV",
+    distanceMiles: 25, driveMinutes: 35, driveLabel: "about 25 mi · 30–40 min", price: 49, priceLabel: "$49",
+    deadlineDate: "2026-11-20", deadlineLabel: "Register by Nov 20", dupr: null, rating: true,
+    men: true, women: true, mixed: true, men30: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: false,
+    men40: false, women40: false, mixed40: false, men45: false, women45: false, mixed45: false,
+    surface: "Indoor", url: "https://app.fluidpb.com/tournaments/everything-pickleball-come-eat-it-tournament-sunday-nov-22nd-2027-tejas-pb-club-georgetown-tx",
+    summary: "A Georgetown option with 50+ women’s and men’s bands that include 3.5 players, plus a lower-level coed bracket.",
+    menDetails: "Men’s 50+ doubles is capped at 3.99 and below. The page shows 12 team spots in the visible bracket.",
+    womenDetails: "Women’s 50+ doubles is capped at 3.99 and below. The page shows 12 team spots in the visible bracket.",
+    mixedDetails: "A coed bracket welcomes men’s, women’s, or mixed teams at 3.10 and below; no 3.5 mixed bracket is published.",
+    format: "The live page publishes bracket start windows but does not state the tournament format or guaranteed game count.",
+    ratings: "The 50+ gender brackets accept players through 3.99. The coed bracket uses an individual DUPR range of 1.00–3.10.",
+    reporting: "The page uses DUPR for bracket eligibility but does not say whether results will be uploaded.",
+    cost: "$49 per player. The organizer says the novice-to-lower-intermediate coed division receives free entry, but the visible registration card still shows $49; confirm before checkout.",
+    deadline: "Registration closes November 20. The $10 cancellation window ended November 1; the page advertises no refund afterward.",
+    note: "The title says “November 22nd 2027,” while the event card and calendar say November 22, 2026. The direct page and directory also disagree on the small current player count. Confirm the year, start time, and reporting policy with the organizer.",
+    email: "mrpickleballrick@aol.com"
+  },
+  {
+    id: "liveball-winter-classic", name: "Liveball Austin Winter Classic", venue: "Apex Pickleball Club", city: "Cedar Park", metro: "Austin area",
+    date: "2026-12-11", end: "2026-12-13", dateLabel: "December 11–13, 2026", day: "11–13", month: "DEC",
+    distanceMiles: 4, driveMinutes: 12, driveLabel: "about 4 mi · 10–15 min", price: 75, priceLabel: "$75 + extra event",
+    deadlineDate: "2026-12-11", deadlineLabel: "Register by Dec 11", dupr: true, rating: true,
+    men: true, women: true, mixed: true, men30: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
+    men40: true, women40: true, mixed40: true, men45: true, women45: false, mixed45: true,
+    surface: "Indoor", url: "https://app.fluidpb.com/tournaments/liveball-austin-winter-classic",
+    summary: "A local three-day event with open-age and older-age 3.0 and 3.5 doubles at Apex.",
+    menDetails: "Saturday, December 12: under-3.3, 3.25–3.8, age-40+ 3.5, age-40+ 4.0, and higher bands. Singles run Sunday.",
+    womenDetails: "Saturday, December 12: 3.0, 3.5, age-40+ 3.5, and 4.0 divisions.",
+    mixedDetails: "Friday lists older-age 3.0, 3.5, and 4.0. Sunday lists open-age 3.0, 3.5, 4.0, and 4.5 bands.",
+    format: "The organizer has not published a guaranteed game count or complete pool-and-playoff format.",
+    ratings: "Individual caps vary by bracket: 3.0 tops out at 3.55; several 3.5 and older-age bands top out at 4.05. Higher mixed and men’s bands add minimum combined-DUPR rules.",
+    reporting: "Every published doubles bracket in the live panel is marked DUPR-recorded.",
+    cost: "The event header lists $75 regular entry, plus $30 for another bracket; check the selected bracket at checkout.",
+    deadline: "Registration closes December 11. Withdrawal fees rise from $20 through November 9, to $30 through November 26, then $45 through December 11.",
+    note: "The current Friday 3.5 mixed bracket is labeled 40+ and showed seven spots on November 30. The page showed 50 of 109 players; check individual brackets.",
+    email: "liveballtx1@gmail.com"
   },
   {
     id: "jomg-san-antonio", name: "JOMG San Antonio Fall Open", venue: "Texas Pickle Hall", city: "Live Oak · San Antonio", metro: "San Antonio",
@@ -246,13 +350,13 @@ const tournaments = [
     reporting: "All matches are explicitly entered into DUPR.",
     cost: "$60 per player. The current team total is $120.",
     deadline: "Registration closes November 9, 2026. Full refunds are available through November 8.",
-    note: "The direct page lists 50 of 81 players. The 3.0 filters include the under-6 combined division; it is not a separately named 3.0 bracket.",
+    note: "The direct page currently says 50 of 145 players, while the Fluid directory shows 155. Availability is division-specific: the visible women’s under-6 field has five spots left. The 3.0 filters include a combined under-6 band, not a separately named 3.0 bracket.",
     email: "info@austinpickleranch.com"
   },
   {
     id: "turkey-bowl", name: "Turkey Bowl · Violet Crown Pickleball", venue: "RacFit", city: "Buda", metro: "Austin area",
     date: "2026-11-20", end: "2026-11-21", dateLabel: "November 20–21, 2026", day: "20–21", month: "NOV",
-    distanceMiles: 47, driveMinutes: 55, driveLabel: "about 47 mi · 50–65 min", price: 50, priceLabel: "$50 through Nov 1",
+    distanceMiles: 47, driveMinutes: 55, driveLabel: "about 47 mi · 50–65 min", price: 60, priceLabel: "$60–$65 target brackets",
     deadlineDate: "2026-11-18", deadlineLabel: "Register by Nov 18", dupr: false, rating: true,
     men: true, women: true, mixed: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
     men40: true, women40: true, mixed40: true, men45: false, women45: false, mixed45: false,
@@ -264,9 +368,9 @@ const tournaments = [
     format: "At least four games are guaranteed; cash prizes require at least eight teams in a 3.0+ division.",
     ratings: "The mixed 3.0–3.5 bracket publishes a combined 5.75–7.0 range. Confirm boundary rules for gender doubles before registering.",
     reporting: "The organizer explicitly says results are not recorded to DUPR, even though DUPR is used for eligibility.",
-    cost: "$50 per player through November 1, then $65.",
+    cost: "The current panel shows $60 for mixed 3.0–3.5 and $65 for most other target brackets; the event header calls $65 the standard rate.",
     deadline: "Registration closes November 18. The live panel says the refund cutoff is November 8, while descriptive text says November 13; confirm before paying.",
-    note: "The page lists nine players. DUPR eligibility does not mean results will be uploaded, and the refund cutoff still conflicts.",
+    note: "The direct page listed 44 players on November 16. DUPR eligibility does not mean results will be uploaded, and the refund cutoff still conflicts. Check bracket availability before paying.",
     email: "violetcrownpickleball@gmail.com"
   },
   {
@@ -476,13 +580,43 @@ const tournaments = [
     reporting: "The listing does not explicitly say whether match results are uploaded to DUPR.",
     cost: "$65 per player on the current listing.",
     deadline: "Registration closes December 16, 2026.",
-    note: "This is the latest verified 2026 listing in the guide. Confirm winter travel and division availability before paying."
+    note: "Confirm winter travel and division availability before paying."
+  },
+  {
+    id: "ppp-san-antonio-2027", name: "PPP Amateur/Senior Tour · San Antonio", venue: "The Picklr San Antonio", city: "Live Oak · San Antonio", metro: "San Antonio",
+    date: "2027-02-05", end: "2027-02-07", dateLabel: "February 5–7, 2027", day: "05–07", month: "FEB",
+    distanceMiles: 105, driveMinutes: 105, driveLabel: "about 105 mi · 1 hr 45 min", price: 45, priceLabel: "$45 + event fees",
+    deadlineDate: "2027-02-17", deadlineLabel: "Published cutoff Feb 17", dupr: true, rating: true,
+    men: true, women: true, mixed: true, women30: true, mixed30: true, men35: true, women35: true, mixed35: true,
+    men40: false, women40: false, mixed40: false, men45: false, women45: false, mixed45: false,
+    surface: "Indoor", url: "https://pickleballtournaments.com/tournaments/ppp-amateur-senior-tour-in-san-antonio-at-picklr-1250-point-qualifier",
+    summary: "An advance San Antonio listing for 3.0–3.49 and 3.5–3.99 play, with several stale template fields that need confirmation.",
+    menDetails: "Men’s doubles is advertised, but the public event tab is still loading and does not expose division-day assignments.",
+    womenDetails: "Women’s doubles is advertised, but the public event tab is still loading and does not expose division-day assignments.",
+    mixedDetails: "Mixed doubles is advertised, but the public event tab is still loading and does not expose division-day assignments.",
+    format: "Full round-robin pool play into bracket play. Matches are best two of three games to 11; the guarantee ranges from 8 to 14 games for divisions with four to eight teams.",
+    ratings: "DUPR gates placement. The organizer defines 3.0 as 3.00–3.49 and 3.5 as 3.50–3.99, permits playing up by half a point, and prohibits playing down.",
+    reporting: "The organizer explicitly says divisions are DUPR-recorded and reported.",
+    cost: "$45 base registration, separate per-event fees, and a $5 processing fee. The page says prices rise in phases but does not publish the current event-fee schedule in its summary.",
+    deadline: "The page lists registration ending February 17, ten days after the February 5–7 event. A valid registration cutoff is therefore unknown.",
+    note: "Advance listing only. It currently shows zero players. Its description links to an unrelated Hurst page, the refund policy names May 14, 2026, and the registration cutoff falls after the event. Confirm dates, brackets, fees, availability, and refund terms directly before making plans."
   }
 ];
 
 const leads = [];
 
 const teamEvents = [
+  {
+    id: "shamrock-smash-2027", group: "local", name: "Shamrock Smash",
+    date: "April 3, 2027", end: "2027-04-03", venue: "Picklr Austin West · Austin · approximately 15–25 min",
+    status: "Local · amateur MLP-style fundraiser",
+    format: "Teams of two women and two men play women’s, men’s, and two mixed games. Tied matches use a singles Dreambreaker. Pool play leads to playoffs.",
+    ratings: "Open and 50+ 3.5 divisions are advertised. The registration panel shows individual DUPR 2.00–3.99; no combined cap is stated. Confirm how the published weakest-player guidance applies.",
+    cost: "$95 per player. Registration opens November 30 and the description gives March 22 as the deadline. The panel offers free cancellation through March 19, while the refund policy says no refunds; confirm before paying.",
+    reporting: "The organizer says the event is not DUPR-rated.",
+    note: "The page showed no registered players on November 16. Its 50+ division requires senior eligibility; confirm exact age rules and bracket availability with the organizer.",
+    url: "https://app.fluidpb.com/tournaments/shamrock-smash-2027", linkLabel: "View Shamrock Smash registration", email: "info@GenieTransplantStrong.org"
+  },
   {
     id: "texas-ranchers-milp", group: "local", name: "The Dink MiLP @ MLP Texas Ranchers Championships",
     date: "November 14–15, 2026 · confirm division day", end: "2026-11-15", venue: "Apex Pickleball Club · Cedar Park · approx. 10–15 min",
@@ -491,29 +625,18 @@ const teamEvents = [
     ratings: "Published caps: DUPR-12 (12.300 total / 3.600 individual), DUPR-14 (14.300 / 4.100), DUPR-16 (16.300 / 4.600), DUPR-18 (18.300 / 5.100), and DUPR-20 (20.900, or 20.300 if DUPR-22 is offered). Confirm which divisions and days are available.",
     cost: "$95 per player ($380 for four), including lunch, plus required active DUPR+ membership. Registration closes November 12; the page labels the cutoff in EST, so confirm local time.",
     reporting: "Official listing identifies a DUPR-verified event.",
-    note: "The current page shows 39 registered players. Its public summary still does not assign divisions to a specific day. Individual ratings lock only after each player joins, signs, and pays. No refunds remain.",
+    note: "The current page shows 44 registered players. Its public summary still does not assign divisions to a specific day. Individual ratings lock only after each player joins, signs, and pays. No refunds remain.",
     url: "https://pickleballtournaments.com/tournaments/the-dink-milp-at-mlp-texas-ranchers-championships", linkLabel: "View local MiLP registration"
   },
   {
-    id: "hallowteam-pickle-yall", group: "travel", name: "Hallowteam Tournament @ Pickle Y'all",
-    date: "October 30–31, 2026 · day label conflict", end: "2026-10-31", venue: "Pickle Y'all · Wimberley · approx. 70–85 min",
-    status: "Within about 2 hours · amateur MLP-style",
-    format: "Four-player teams with two men and two women play one women’s, one men’s, and two mixed games, plus a possible Dreambreaker. Round robin leads to a seeded playoff; six games are guaranteed.",
-    ratings: "DUPR-12 caps each player at 3.50 and the team at 12.50. The DUPR-15 bracket plays October 31; confirm its exact individual limit.",
-    cost: "$60 per player now; members receive 50% off with a code. Registration closes October 28. Withdrawals cost $10 through October 27; no refunds afterward.",
-    reporting: "DUPR ratings are enforced for eligibility, but the organizer explicitly says results are not recorded.",
-    note: "The page lists 18 players and three spots in DUPR-12. It says October 30–31 but still calls October 31 “Sunday”; October 31, 2026 is Saturday. Confirm the correct division day directly.",
-    url: "https://app.fluidpb.com/tournaments/hallowteam-tounament-pickle-y-all", linkLabel: "View Hallowteam registration", email: "libby@pickle-y-all.com"
-  },
-  {
-    id: "turkey-trio", group: "travel", name: "The Turkey Trio Tournament",
+    id: "turkey-trio", group: "travel", name: "The Turkey Trio Tournament (50+)",
     date: "November 21–22, 2026 · confirm bracket day", end: "2026-11-22", venue: "Pickle Y'all · Wimberley · approx. 70–85 min",
     status: "Within about 2 hours · three-player team event",
     format: "Each team has two men and one woman. A matchup plays men’s doubles first, then two mixed doubles games. All three games are played in round robin; six games are guaranteed before the playoff.",
     ratings: "The visible DUPR-9 bracket caps each player at 3.50 and the team at 9.75. Two other brackets are advertised but their public caps are not exposed.",
-    cost: "$40 per player through October 31, then $55; members receive 50% off. Registration closes November 20. Withdrawals cost $10 through November 17; no refunds afterward.",
+    cost: "$55 per player now; the $40 early period ended October 31. Members receive 50% off. Registration closes November 20. Withdrawals cost $10 through November 17; no refunds afterward.",
     reporting: "The organizer explicitly says the tournament is DUPR-enforced and results will be recorded.",
-    note: "Three-player format rather than official four-player MiLP. The visible DUPR-9 bracket has eight spots and no registrants. Confirm the bracket, division day, and checkout total.",
+    note: "The title now says 50+. The visible DUPR-9 bracket showed one spot left and the event listed 15 players on November 16. Confirm age rules, bracket day, and checkout total.",
     url: "https://app.fluidpb.com/tournaments/turkey-trio", linkLabel: "View Turkey Trio registration", email: "libby@pickle-y-all.com"
   },
   {

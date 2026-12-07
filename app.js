@@ -152,9 +152,10 @@ function dateMarkup(event) {
 
 function renderEvent(event) {
   const e = Object.fromEntries(Object.entries(event).map(([key, value]) => [key, typeof value === 'string' ? escapeHtml(value) : value]));
-  const latest = ['002-farewell', 'austin-amateur-open-2027', 'liveball-winter-classic', 'king-of-the-haus', 'christmas-grand-moneyball', 'glam-slam-ii', 'casa-winter-space-city', 'elite-jingle-ball', 'era-texas-open', 'san-antonio-open', 'ppp-san-antonio-2027'].includes(event.id);
+  const current = ['002-farewell', 'austin-amateur-open-2027', 'liveball-winter-classic', 'epoch-winter-slam'].includes(event.id);
+  const latest = ['king-of-the-haus', 'christmas-grand-moneyball', 'glam-slam-ii', 'casa-winter-space-city', 'elite-jingle-ball', 'era-texas-open', 'san-antonio-open', 'ppp-san-antonio-2027'].includes(event.id);
   const recent = ['apex-turkey-tourney', 'turkey-bowl'].includes(event.id);
-  const sourceAge = latest ? 'Selected details checked November 30, 2026.' : recent ? 'Selected details checked November 16, 2026.' : 'Details last researched October 26 or November 2, 2026; reconfirm with the organizer.';
+  const sourceAge = current ? 'Selected details checked December 7, 2026.' : latest ? 'Selected details checked November 30, 2026.' : recent ? 'Selected details checked November 16, 2026.' : 'Details last researched October 26 or November 2, 2026; reconfirm with the organizer.';
   const fit = fitInfo(event);
   const dupr = duprInfo(event);
   const deadline = deadlineInfo(event);

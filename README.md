@@ -1,6 +1,6 @@
 # Next Court — Austin and Texas tournament guide
 
-A responsive, static guide to upcoming doubles tournaments, dated team events, and Pickleland’s recurring programs. The November 30 outlook covers four months through March 30, 2027, with an additional April team event. The default view stays within 40 miles of Cedar Park; a second range reaches roughly two hours, and the statewide view covers Austin, San Antonio, Houston, and Dallas–Fort Worth.
+A responsive, static guide to upcoming doubles tournaments, dated team events, and Pickleland’s recurring programs. The December 7 outlook covers four months through April 7, 2027. The default view stays within 40 miles of Cedar Park; a second range reaches roughly two hours, and the statewide view covers Austin, San Antonio, Houston, and Dallas–Fort Worth.
 
 **Live:** https://chriswiles.github.io/cedar-park-pickleball-tournaments/
 
@@ -35,11 +35,15 @@ Google Fonts is optional; system sans-serif fonts render if unavailable. No anal
 
 ## Team and recurring play
 
-The `Team events` and `Recurring play` tabs keep team formats and weekly programs separate from dated doubles tournaments. The team view includes Shamrock Smash, the Turkey Trio in Wimberley, and Pickleland’s recurring program. Local, travel, and recurring filters are independent of the doubles filters. Eligibility enforcement and result reporting are documented separately for every team listing.
+The `Team events` and `Recurring play` tabs keep team formats and weekly programs separate from dated doubles tournaments. The team view includes Shamrock Smash and Pickleland’s recurring program. Local, travel, and recurring filters are independent of the doubles filters. Eligibility enforcement and result reporting are documented separately for every team listing.
 
 ## Doubles divisions
 
 The finder separates play type, skill, travel, date range, DUPR reporting, search, and sort controls. Compact comparison rows show the fields people need to scan first, including bracket fit, drive, listed price, guaranteed games, reporting status, and registration deadline. Expanding a row reveals the complete schedules, eligibility, warnings, fees, source uncertainty, and registration link. A match can be an exact skill bracket or a clearly published combined-team or “and above” band that fits that player level; the row calls out the difference. Filter choices are preserved in the URL for sharing.
+
+## December 7 refresh
+
+002 Farewell moved from February 26–28 to February 5–7, with registration now closing February 2; its refund terms still conflict. Added the longer-drive EPOCH Winter Slam, whose header and division schedule disagree on dates. Updated Liveball and Austin Amateur Open prices or player counts, and Shamrock Smash registration is open. Completed events are hidden automatically. Some listings retain older source checks, including Hurst's inaccessible registration page.
 
 ## November 30 refresh
 

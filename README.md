@@ -1,6 +1,6 @@
 # Next Court — Austin and Texas tournament guide
 
-A responsive, static guide to upcoming doubles tournaments, dated team events, and Pickleland’s recurring programs. The December 7 outlook covers four months through April 7, 2027. The default view stays within 40 miles of Cedar Park; a second range reaches roughly two hours, and the statewide view covers Austin, San Antonio, Houston, and Dallas–Fort Worth.
+A responsive, static guide to upcoming doubles tournaments, dated team events, and Pickleland’s recurring programs. The December 14 outlook covers four months through April 14, 2027. The default view stays within 40 miles of Cedar Park; a second range reaches roughly two hours, and the statewide view covers Austin, San Antonio, Houston, and Dallas–Fort Worth.
 
 **Live:** https://chriswiles.github.io/cedar-park-pickleball-tournaments/
 
@@ -19,7 +19,7 @@ Open http://localhost:4173. GitHub Pages serves the repository root on `main`; `
 - Edit the structured records in `events.js` and the edition date in `index.html`.
 - Keep organizer URLs direct where available. Links to general directories or club sites are explicitly labeled.
 - Preserve distinctions between confirmed DUPR reporting (`dupr: true`), explicitly non-recorded events (`dupr: false`), and unknown reporting (`dupr: null`). Rating eligibility alone does not establish reporting.
-- Selected local sources were checked November 30, 2026; other listings retain earlier research. Fees and availability can change. The guide does not automatically discover new events or refresh source data.
+- Selected sources were checked December 14, 2026; other listings retain earlier research. Fees and availability can change. The guide does not automatically discover new events or refresh source data.
 - Completed listings are hidden from upcoming views after their advertised dates pass, using America/Chicago dates. This is not a claim that an event occurred or was canceled.
 - Distances and drive times are planning estimates from central Cedar Park, not live navigation. The 40-mile filter uses approximate distance; the two-hour filter uses a normal-traffic estimate.
 - Sort by listed fee uses each event’s current base or first-division price. Additional event and service fees can apply, so checkout prices may differ.
@@ -40,6 +40,10 @@ The `Team events` and `Recurring play` tabs keep team formats and weekly program
 ## Doubles divisions
 
 The finder separates play type, skill, travel, date range, DUPR reporting, search, and sort controls. Compact comparison rows show the fields people need to scan first, including bracket fit, drive, listed price, guaranteed games, reporting status, and registration deadline. Expanding a row reveals the complete schedules, eligibility, warnings, fees, source uncertainty, and registration link. A match can be an exact skill bracket or a clearly published combined-team or “and above” band that fits that player level; the row calls out the difference. Filter choices are preserved in the URL for sharing.
+
+## December 14 refresh
+
+Added the January 31 National Art Day mixed doubles tournament at Apex with 6.0 and 7.0 combined caps. The title mentions gender doubles, but their brackets were not visible. EPOCH's header now agrees with the January 15–17 schedule. Updated availability snapshots for 002 Farewell, Austin Amateur Open, PPP, and Shamrock Smash. PPP's cutoff and refund dates remain inconsistent; Hurst's registration page remained inaccessible.
 
 ## December 7 refresh
 

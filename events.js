@@ -1,6 +1,24 @@
 // Mixed-date curated snapshot: local additions checked November 16, 2026. See README.
 const tournaments = [
   {
+    id: "baseline-winter-open", name: "Baseline Winter Open", venue: "Tejas Pickleball Club", city: "Georgetown", metro: "Austin area",
+    date: "2027-01-30", end: "2027-01-30", dateLabel: "January 30, 2027", day: "30", month: "JAN",
+    distanceMiles: 25, driveMinutes: 35, driveLabel: "about 25 mi · 30–40 min", price: 30, priceLabel: "$30 through Jan 1",
+    deadlineDate: "2027-01-26", deadlineLabel: "Register by Jan 26", dupr: null, rating: true,
+    men: true, women: true, mixed: false, men30: false, women30: true, mixed30: false, men35: true, women35: true, mixed35: false, men40: true, women40: false, mixed40: false, men45: false, women45: false, mixed45: false,
+    surface: "Check venue details", url: "https://app.fluidpb.com/tournaments/baseline-winter-open",
+    summary: "Georgetown doubles with men’s 3.5 and women’s 3.5+ divisions.",
+    menDetails: "Men’s 3.5 and 4.0+ are listed. The bracket panel displays an 8 a.m. label; confirm division start times.",
+    womenDetails: "Women’s 3.0 and 3.5+ are listed. The bracket panel displays an 8 a.m. label; confirm division start times.",
+    mixedDetails: "No mixed division is visible on the registration page.",
+    format: "The public listing does not specify a game guarantee or full format; ask the organizer.",
+    ratings: "Men’s 3.5: individual at most 3.99 and combined at most 7.90. Women’s 3.5+: individual 3.00–3.99 and combined 6.50–7.90. Confirm age eligibility.",
+    reporting: "The listing uses DUPR for eligibility but does not state whether results are reported.",
+    cost: "$30 per player through January 1, then $35; check checkout for additional charges.",
+    deadline: "Registration closes January 26. Free cancellation through January 16; no refund afterward. The organizer says substitutes are allowed.",
+    note: "On December 21, men’s 3.5 showed two spots and women’s 3.5+ seven; women’s 3.0 was full with a waitlist. Check live availability.", email: "rick@baselinepickleballusa.com"
+  },
+  {
     id: "national-art-day", name: "National Art Day Tournament", venue: "Apex Pickleball Club", city: "Cedar Park", metro: "Austin area",
     date: "2027-01-31", end: "2027-01-31", dateLabel: "January 31, 2027", day: "31", month: "JAN",
     distanceMiles: 4, driveMinutes: 12, driveLabel: "about 4 mi · 10–15 min", price: 58, priceLabel: "$58 per player",
@@ -10,8 +28,8 @@ const tournaments = [
     summary: "A local mixed doubles event with combined 6.0 and 7.0 caps and DUPR reporting.",
     menDetails: "The title mentions a men’s 7.5 division, but the visible bracket panel does not confirm it; ask the organizer.", womenDetails: "The title mentions a women’s 7.5 division, but the visible bracket panel does not confirm it; ask the organizer.", mixedDetails: "Combined 6.0 and 7.0 divisions are visible. The page displays 10 a.m. and 1 p.m. time labels; confirm each bracket’s start.",
     format: "The public page does not specify a game guarantee or full tournament format.", ratings: "Mixed 6.0 caps the team at 6.00 and each player at 3.60. Mixed 7.0 caps the team at 7.00 and each player at 3.90.", reporting: "The organizer says the event is DUPR recorded with live reporting.",
-    cost: "$58 per player.", deadline: "Registration closes January 29. The panel lists a $15 cancellation fee through December 31 and no refund afterward; confirm any substitution options.",
-    note: "On December 14 the 6.0 mixed bracket showed four spots and the 7.0 bracket eight. Check live availability and confirm the unexposed gender brackets.", email: "mrpickleballrick@aol.com"
+    cost: "$58 per player for the first event and $35 per additional bracket.", deadline: "Registration closes January 29. The panel lists a $15 cancellation fee through December 31 and no refund afterward; confirm any substitution options.",
+    note: "On December 21 the 6.0 mixed bracket showed two spots and the 7.0 bracket seven. Check live availability and confirm the unexposed gender brackets.", email: "mrpickleballrick@aol.com"
   },
   {
     id: "epoch-winter-slam", name: "2nd Annual EPOCH Winter Slam", venue: "EPOCH Pickleball", city: "San Antonio", metro: "San Antonio",
@@ -24,7 +42,7 @@ const tournaments = [
     menDetails: "The description schedules men’s 3.5 on Saturday January 16; 4.0 is Friday evening.", womenDetails: "The description schedules women’s 3.5 on Saturday January 16; 4.0 is Friday evening.", mixedDetails: "The description schedules mixed 3.5 on Sunday January 17.",
     format: "The registration panel promises four games per player; check the organizer for the playoff format.", ratings: "3.0, 3.5, 4.0 and 4.5+ divisions are advertised; exact individual and combined caps are not stated. Age splits depend on participation.", reporting: "The listing references DUPR divisions but does not explicitly confirm results will be reported.",
     cost: "$65 per player, rising to $70 January 1; check checkout for any additional charges.", deadline: "Registration closes January 13 at 8 p.m. Central. Refund requests are accepted within 48 hours of registration, less processing fees; afterward registrations are non-refundable.",
-    note: "The header and schedule now both show January 15–17. The page listed 38 players on December 14; confirm division start times and reporting policy before traveling.", email: "joseph.trevino@epochpickleball.com"
+    note: "The header and schedule both show January 15–17. The page listed 51 players on December 21; confirm division start times and reporting policy before traveling.", email: "joseph.trevino@epochpickleball.com"
   },
   {
     id: "002-farewell", name: "002 Farewell Tournament", venue: "The Picklr Austin West", city: "Austin", metro: "Austin area",
@@ -41,7 +59,7 @@ const tournaments = [
     ratings: "DUPR enforced. Caps vary; the visible women’s 50+ and 60+ 3.5 brackets allow 3.00–4.04 per player. Confirm other individual and combined caps.", reporting: "The organizer says all divisions are DUPR recorded.",
     cost: "$65 through December 31, $75 through January 20, then $85 through February 3; $35 for another bracket. The panel also shows a $65 standard rate; confirm checkout.",
     deadline: "Registration panel closes February 2. It offers free cancellation through January 26, but the written policy names April 1, 2026 and a $10 fee. Confirm refund terms.",
-    note: "The organizer lists February 5–7, moved from February 26–28. The page showed 50 of 66 players on December 14; check individual brackets and confirm refund policy.", email: "Team002@002pickleball.com"
+    note: "The organizer lists February 5–7, moved from February 26–28. The page showed 50 of 89 players on December 21; check individual brackets and confirm refund policy.", email: "Team002@002pickleball.com"
   },
   {
     id: "king-of-the-haus", name: "King of the Haus · Men’s 3.5+", venue: "Austin Pickle Haus", city: "Pflugerville", metro: "Austin area",
@@ -68,7 +86,7 @@ const tournaments = [
     menDetails: "Saturday, January 23: 3.5, including any-age and 50+ brackets.", womenDetails: "Saturday, January 23: skill and age divisions including 3.5; confirm bracket availability.", mixedDetails: "Sunday, January 24: skill and age divisions including 3.5; confirm bracket availability.",
     format: "Round robin followed by brackets for advancing teams; at least six games guaranteed.", ratings: "APA uses skill and age brackets and applies its published DUPR qualifying rules. Confirm individual and combined limits with the organizer.", reporting: "The event page uses DUPR for placement but does not explicitly confirm result reporting.",
     cost: "$75 per player currently; the page says it rises to $85 December 24. First event included; each additional event is $35.", deadline: "Registration closes January 20 at 8 a.m. The organizer offers no refunds; withdrawals at least two weeks before the event receive a credit.",
-    note: "The listing showed 23 players on December 14. Brackets may be merged or split; verify age eligibility, start times, and reporting before registering."
+    note: "The listing showed 42 players on December 21. The platform says self-rating is used for event selection, while APA applies qualifying DUPR rules to placement. Verify age eligibility, start times, and reporting before registering."
   },
   {
     id: "trey-baring", name: "Trey Baring Foundation Tournament", venue: "Tejas Pickleball Club", city: "Georgetown", metro: "Austin area",
@@ -607,7 +625,7 @@ const tournaments = [
     reporting: "The organizer explicitly says divisions are DUPR-recorded and reported.",
     cost: "$55 base registration on the current panel, plus event and processing fees; confirm the total at checkout.",
     deadline: "The page lists registration ending February 17, ten days after the February 5–7 event. A valid registration cutoff is therefore unknown.",
-    note: "Advance listing only. It showed two players on December 14. Its description links to an unrelated Hurst page, the refund policy names May 14, 2026, and the registration cutoff falls after the event. Confirm dates, brackets, fees, availability, and refund terms directly before making plans."
+    note: "Advance listing only. It showed 19 players on December 21. Its description links to an unrelated Hurst page, the refund policy names May 14, 2026, and the registration cutoff falls after the event. Confirm dates, brackets, fees, availability, and refund terms directly before making plans."
   }
 ];
 
@@ -622,7 +640,7 @@ const teamEvents = [
     ratings: "Open and 50+ 3.5 divisions are advertised. The registration panel shows individual DUPR 2.00–3.99; no combined cap is stated. Confirm how the published weakest-player guidance applies.",
     cost: "$95 per player. Registration closes March 22. The panel offers free cancellation through March 19, while the refund policy says no refunds; confirm before paying.",
     reporting: "The organizer says the event is not DUPR-rated.",
-    note: "On December 14 both 3.5 divisions showed eight spots. The 50+ division requires senior eligibility; confirm exact age rules and availability with the organizer.",
+    note: "On December 21 both 3.5 divisions showed eight spots. The 50+ division requires senior eligibility; confirm exact age rules and availability with the organizer.",
     url: "https://app.fluidpb.com/tournaments/shamrock-smash-2027", linkLabel: "View Shamrock Smash registration", email: "mich@genietransplantstrong.org"
   },
   {

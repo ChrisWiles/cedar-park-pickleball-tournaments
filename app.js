@@ -108,6 +108,8 @@ function fitInfo(event) {
     return {label, kind: 'neutral'};
   }
 
+  if (event.fitLabel) return {label: event.fitLabel, kind: 'compatible'};
+
   const matchedPlays = state.play === 'all'
     ? plays.filter(play => hasDivision(event, play, state.skill))
     : [state.play];
@@ -152,10 +154,10 @@ function dateMarkup(event) {
 
 function renderEvent(event) {
   const e = Object.fromEntries(Object.entries(event).map(([key, value]) => [key, typeof value === 'string' ? escapeHtml(value) : value]));
-  const current = ['baseline-winter-open', 'national-art-day', '002-farewell', 'austin-amateur-open-2027', 'epoch-winter-slam', 'ppp-san-antonio-2027'].includes(event.id);
+  const current = ['new-year-tourney', 'bulldogs-georgetown', 'sweetheart-couples', 'baseline-winter-open', 'national-art-day', '002-farewell', 'austin-amateur-open-2027', 'epoch-winter-slam', 'ppp-san-antonio-2027'].includes(event.id);
   const latest = ['liveball-winter-classic', 'king-of-the-haus', 'christmas-grand-moneyball', 'glam-slam-ii', 'casa-winter-space-city', 'elite-jingle-ball', 'era-texas-open', 'san-antonio-open'].includes(event.id);
   const recent = ['apex-turkey-tourney', 'turkey-bowl'].includes(event.id);
-  const sourceAge = current ? 'Selected details checked December 21, 2026.' : latest ? 'Selected details checked November 30 or December 7, 2026.' : recent ? 'Selected details checked November 16, 2026.' : 'Some details retain older research; reconfirm with the organizer.';
+  const sourceAge = current ? 'Selected details checked December 28, 2026.' : latest ? 'Selected details checked November 30 or December 7, 2026.' : recent ? 'Selected details checked November 16, 2026.' : 'Some details retain older research; reconfirm with the organizer.';
   const fit = fitInfo(event);
   const dupr = duprInfo(event);
   const deadline = deadlineInfo(event);
